@@ -1,0 +1,16 @@
+
+
+# Ignore the Secret Key (Security Risk!)
+secret.key
+
+# Ignore heavy data files and folders
+processed.cleveland.data
+hospital_A/
+hospital_B/
+hospital_C/
+*.csv
+*.pkg
+
+# Ignore Python cache
+__pycache__/
+*.pyc
